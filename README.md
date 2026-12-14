@@ -1,0 +1,10 @@
+# Git basics lab
+
+My first git repository.
+
+# Learning Goals
+- Linux fundamentals
+- Git and Github
+- DevOps fundamentals
+
+Practicing Git version control.
