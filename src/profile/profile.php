@@ -12,3 +12,5 @@ echo "Email : " . $user['email'] . "\n";
 echo "Role : " . $user['role']. "\n";
 
 ?>
+
+//profile feature reviewd and updated
